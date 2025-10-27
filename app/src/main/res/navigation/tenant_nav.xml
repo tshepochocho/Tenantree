@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/tenant_nav"
+    app:startDestination="@id/tenantDashboardFragment">
+
+    <fragment
+        android:id="@+id/tenantDashboardFragment"
+        android:name="vc.codeblooded.tenantree.ui.tenant.TenantDashboardFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_tenant_dashboard">
+        <action
+            android:id="@+id/action_tenantDashboard_to_assistant"
+            app:destination="@id/tenantAssistantFragment" />
+        <action
+            android:id="@+id/action_tenantDashboard_to_notifications"
+            app:destination="@id/tenantNotificationsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/tenantLeasesFragment"
+        android:name="vc.codeblooded.tenantree.ui.tenant.TenantLeasesFragment"
+        android:label="Leases"
+        tools:layout="@layout/fragment_tenant_leases">
+        <action
+            android:id="@+id/action_tenantLeases_to_detail"
+            app:destination="@id/tenantLeaseDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/tenantPaymentsFragment"
+        android:name="vc.codeblooded.tenantree.ui.tenant.TenantPaymentsFragment"
+        android:label="Payments"
+        tools:layout="@layout/fragment_tenant_payments" />
+
+    <fragment
+        android:id="@+id/tenantMaintenanceFragment"
+        android:name="vc.codeblooded.tenantree.ui.tenant.TenantMaintenanceFragment"
+        android:label="Maintenance"
+        tools:layout="@layout/fragment_tenant_maintenance">
+        <action
+            android:id="@+id/action_tenantMaintenance_to_create"
+            app:destination="@id/tenantMaintenanceCreateFragment" />
+        <action
+            android:id="@+id/action_tenantMaintenance_to_detail"
+            app:destination="@id/tenantMaintenanceDetailFragment" />
+        <action
+            android:id="@+id/action_tenantMaintenance_to_assistant"
+            app:destination="@id/tenantAssistantFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/tenantProfileFragment"
+        android:name="vc.codeblooded.tenantree.ui.tenant.TenantProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_tenant_profile">
+        <action
+            android:id="@+id/action_tenantProfile_to_notifications"
+            app:destination="@id/tenantNotificationsFragment" />
+        <action
+            android:id="@+id/action_tenantProfile_to_assistant"
+            app:destination="@id/tenantAssistantFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/tenantLeaseDetailFragment"
+        android:name="vc.codeblooded.tenantree.ui.tenant.TenantLeaseDetailFragment"
+        android:label="Lease"
+        tools:layout="@layout/fragment_tenant_lease_detail">
+        <argument
+            android:name="leaseId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/tenantMaintenanceCreateFragment"
+        android:name="vc.codeblooded.tenantree.ui.tenant.TenantMaintenanceCreateFragment"
+        android:label="Add Maintenance"
+        tools:layout="@layout/fragment_tenant_maintenance_create" />
+
+    <fragment
+        android:id="@+id/tenantMaintenanceDetailFragment"
+        android:name="vc.codeblooded.tenantree.ui.tenant.TenantMaintenanceDetailFragment"
+        android:label="Maintenance Detail"
+        tools:layout="@layout/fragment_tenant_maintenance_detail">
+        <argument
+            android:name="requestId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/tenantAssistantFragment"
+        android:name="vc.codeblooded.tenantree.ui.tenant.TenantAssistantFragment"
+        android:label="Assistant"
+        tools:layout="@layout/fragment_tenant_assistant" />
+
+    <fragment
+        android:id="@+id/tenantNotificationsFragment"
+        android:name="vc.codeblooded.tenantree.ui.tenant.TenantNotificationsFragment"
+        android:label="Notifications"
+        tools:layout="@layout/fragment_tenant_notifications">
+        <action
+            android:id="@+id/action_tenantNotifications_to_detail"
+            app:destination="@id/tenantNotificationDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/tenantNotificationDetailFragment"
+        android:name="vc.codeblooded.tenantree.ui.tenant.TenantNotificationDetailFragment"
+        android:label="Notification"
+        tools:layout="@layout/fragment_tenant_notification_detail">
+        <argument
+            android:name="title"
+            app:argType="string" />
+        <argument
+            android:name="content"
+            app:argType="string" />
+        <argument
+            android:name="timestamp"
+            app:argType="string" />
+    </fragment>
+
+</navigation>
+

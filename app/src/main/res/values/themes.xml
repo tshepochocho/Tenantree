@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.Tenantree" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Brand -->
+        <item name="colorPrimary">@color/brand_green_500</item>
+        <item name="colorPrimaryVariant">@color/brand_green_500</item>
+        <item name="colorSecondary">@color/brand_mint_200</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Surfaces -->
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/neutral_700</item>
+
+        <!-- System bars -->
+        <item name="android:statusBarColor">@color/brand_ink_900</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="23">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+
+        <!-- Widgets -->
+        <item name="textInputStyle">@style/Tenantree.TextInputStyle</item>
+        <item name="materialCardViewStyle">@style/Tenantree.Card</item>
+        <item name="materialButtonStyle">@style/Tenantree.Button</item>
+        <item name="materialButtonOutlinedStyle">@style/Tenantree.Button.Outlined</item>
+
+        <!-- Default font -->
+        <item name="android:fontFamily">@font/poppins_regular</item>
+    </style>
+
+    <style name="Tenantree.TextInputStyle" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/neutral_200</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="android:fontFamily">@font/poppins_regular</item>
+    </style>
+
+    <style name="Tenantree.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardUseCompatPadding">true</item>
+        <item name="cardBackgroundColor">@color/white</item>
+        <item name="strokeColor">@color/neutral_200</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="Tenantree.Button" parent="Widget.MaterialComponents.Button">
+        <item name="android:fontFamily">@font/poppins_medium</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="backgroundTint">@color/brand_green_500</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:minHeight">48dp</item>
+    </style>
+
+    <style name="Tenantree.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:fontFamily">@font/poppins_medium</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="strokeColor">@color/neutral_200</item>
+        <item name="android:textColor">@color/neutral_700</item>
+        <item name="android:minHeight">48dp</item>
+    </style>
+    <style name="Tenantree.Button.Destructive" parent="Widget.MaterialComponents.Button">
+        <item name="android:fontFamily">@font/poppins_medium</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="backgroundTint">@color/danger_500</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <!-- Segmented control parent fix -->
+    <style name="Tenantree.SegmentedGroup" parent="Widget.MaterialComponents.MaterialButtonToggleGroup"/>
+
+    <!-- Typography helpers -->
+    <style name="T.Display">
+        <item name="android:textSize">28sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">@font/poppins_extrabold</item>
+        <item name="android:textColor">@color/neutral_700</item>
+    </style>
+    <style name="T.Title">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">@font/poppins_bold</item>
+        <item name="android:textColor">@color/neutral_700</item>
+    </style>
+    <style name="T.Body">
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+        <item name="android:textColor">@color/neutral_700</item>
+    </style>
+    <style name="T.Caption">
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">@font/poppins_regular</item>
+        <item name="android:textColor">@color/neutral_500</item>
+    </style>
+
+    <!-- Build-unblocker: resolves any accidental @style/T -->
+    <style name="T">
+        <item name="android:fontFamily">@font/poppins_regular</item>
+        <item name="android:textColor">@color/neutral_700</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+</resources>

@@ -1,0 +1,63 @@
+﻿<resources>
+    <string name="app_name">Tenantree</string>
+    <string name="gf_poppins_400">name=Poppins&amp;weight=400</string>
+    <string name="gf_poppins_500">name=Poppins&amp;weight=500</string>
+    <string name="gf_poppins_700">name=Poppins&amp;weight=700</string>
+    <string name="gf_poppins_800">name=Poppins&amp;weight=800</string>
+    <string name="api_base_url">http://10.0.2.2:5142/</string>
+    <string name="google_web_client_id">353113318636-0cuvd8otsqbgcuka42l7b9e9n99487jc.apps.googleusercontent.com</string>
+    <string name="sign_up">Create Account</string>
+    <string name="loading_creating_account">Creating account...</string>
+    <string name="have_account_sign_in">Already have an account? Sign in</string>
+    <string name="label_full_name">Full name</string>
+    <string name="label_email">Email</string>
+    <string name="label_phone">Phone</string>
+    <string name="label_password">Password</string>
+    <string name="btn_google_sign_up">Sign up with Google</string>
+    <string name="sign_in">Sign In</string>
+    <string name="remember_me">Remember me</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="dont_have_account">Dont have an account?</string>
+    <string name="create_one">Create one</string>
+    <string name="btn_google_sign_in">Sign in with Google</string>
+    <string name="signing_in">Signing in...</string>
+    <string name="creating_account">Creating account...</string>
+    <string name="google_sign_in_failed">Google sign-in failed (%1$d)</string>
+    <string name="biometric_title">Biometric verification</string>
+    <string name="biometric_subtitle">Use Face/Touch ID to sign in</string>
+    <string name="biometric_unavailable">Biometric authentication not available on this device.</string>
+    <string name="verified">Verified</string>
+    <string name="loading">Loading...</string>
+    <string name="sending">Sending...</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="header_login_title1">Go ahead and set up</string>
+    <string name="header_login_title2">your account</string>
+    <string name="header_login_sub">Sign in to enjoy the best managing experience</string>
+    <string name="login_tab">Login</string>
+    <string name="register_tab">Register</string>
+    <string name="email_address">Email Address</string>
+    <string name="password">Password</string>
+    <string name="or_login_with">Or login with</string>
+    <string name="terms_short">By continuing you agree to our Terms and Privacy</string>
+    <string name="hint_email">Email Address</string>
+    <string name="forgot_title">Reset password</string>
+    <string name="forgot_subtitle">We will send a reset link to your email</string>
+    <string name="send_reset_link">Send reset link</string>
+    <string name="cd_reset_password_mail_icon">Mail icon</string>
+    <string name="prospect_search_hint">Search by city, price, type...</string>
+    <string name="prospect_listings_title">Property Gallery</string>
+    <string name="prospect_no_results">No properties match your filters right now.</string>
+    <string name="prospect_apply_success_title">Application received</string>
+    <string name="menu_notifications">Notifications</string>
+    <string name="menu_settings">Settings</string>
+    <string name="fab_start_application">Start new application</string>
+    <string name="fab_new_request">Log maintenance request</string>
+    <string name="prospect_apply_success_message">We will email you updates shortly.</string>
+    <string name="tenant_dashboard_title">Home</string>
+    <string name="tenant_leases_title">My Leases</string>
+    <string name="tenant_lease_detail_title">Lease Detail</string>
+    <string name="assign_button_description">Assign task</string>
+    <string name="resolve_button_description">Resolve issue</string>
+    <string name="send_button_description">Send reply</string>
+</resources>

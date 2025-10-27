@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app='http://schemas.android.com/apk/res-auto'
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="10dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical">
+
+        <ImageView
+            android:layout_width="28dp" android:layout_height="28dp"
+            android:src="@drawable/ic_notifications_24"
+            android:background="@drawable/bg_lang_code_badge"
+            android:padding="6dp" android:contentDescription="@null"/>
+
+        <TextView
+            android:id="@+id/tvTitle" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:layout_marginStart="8dp"
+            android:text="Scheduled inspection notice" android:textColor="@color/neutral_700"
+            android:fontFamily="@font/poppins_medium" android:textSize="14sp" android:maxLines="1" android:ellipsize="end"/>
+
+        <TextView
+            android:id="@+id/chipPriority" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="low" android:textColor="@color/brand_green_500"
+            android:fontFamily="@font/poppins_medium" android:textSize="12sp"
+            android:paddingLeft="8dp" android:paddingRight="8dp" android:paddingTop="2dp" android:paddingBottom="2dp"
+            android:background="@drawable/bg_chip_mint"/>
+
+        <Space android:layout_width="6dp" android:layout_height="1dp"/>
+
+        <TextView
+            android:id="@+id/chipAudience" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="all" android:textColor="@color/neutral_700"
+            android:fontFamily="@font/poppins_medium" android:textSize="12sp"
+            android:paddingLeft="8dp" android:paddingRight="8dp" android:paddingTop="2dp" android:paddingBottom="2dp"
+            android:background="@drawable/bg_pill_outlined"/>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvMeta" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="4dp" android:text="Sent • 340 recipients • Opens 0% • Clicks 0%"
+        android:textColor="@color/neutral_500" android:textSize="12sp" android:fontFamily="@font/poppins_regular"/>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginTop="8dp">
+
+        <Button
+            android:id="@+id/btnResend" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1"
+            android:text="Resend"/>
+
+        <Space android:layout_width="8dp" android:layout_height="1dp"/>
+
+        <Button
+            android:id="@+id/btnCancel" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1"
+            android:text="Cancel"/>
+    </LinearLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="10dp"
+        android:background="@color/neutral_200"/>
+</LinearLayout>

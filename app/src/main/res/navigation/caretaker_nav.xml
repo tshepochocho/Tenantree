@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/caretaker_nav"
+    app:startDestination="@id/caretakerDashboardFragment">
+
+    <fragment
+        android:id="@+id/caretakerDashboardFragment"
+        android:name="vc.codeblooded.tenantree.ui.caretaker.CaretakerDashboardFragment"
+        android:label="Dashboard"
+        tools:layout="@layout/fragment_caretaker_dashboard" />
+
+    <fragment
+        android:id="@+id/caretakerMaintenanceFragment"
+        android:name="vc.codeblooded.tenantree.ui.caretaker.CaretakerMaintenanceFragment"
+        android:label="Maintenance"
+        tools:layout="@layout/fragment_caretaker_maintenance" />
+
+    <fragment
+        android:id="@+id/caretakerPropertiesFragment"
+        android:name="vc.codeblooded.tenantree.ui.caretaker.CaretakerPropertiesFragment"
+        android:label="Properties"
+        tools:layout="@layout/fragment_caretaker_properties" />
+
+    <fragment
+        android:id="@+id/caretakerProfileFragment"
+        android:name="vc.codeblooded.tenantree.ui.caretaker.CaretakerProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_caretaker_profile" />
+
+    <fragment
+        android:id="@+id/caretakerNotificationsFragment"
+        android:name="vc.codeblooded.tenantree.ui.caretaker.CaretakerNotificationsFragment"
+        android:label="Notifications"
+        tools:layout="@layout/fragment_caretaker_notifications" />
+
+</navigation>

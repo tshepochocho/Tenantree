@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/manager_nav"
+    app:startDestination="@id/managerDashboardFragment">
+
+    <fragment
+        android:id="@+id/managerDashboardFragment"
+        android:name="vc.codeblooded.tenantree.ui.manager.ManagerDashboardFragment"
+        android:label="Dashboard"
+        tools:layout="@layout/fragment_manager_dashboard" />
+
+    <fragment
+        android:id="@+id/managerPropertiesFragment"
+        android:name="vc.codeblooded.tenantree.ui.manager.ManagerPropertiesFragment"
+        android:label="Properties"
+        tools:layout="@layout/fragment_manager_properties" />
+
+    <fragment
+        android:id="@+id/managerTenantsFragment"
+        android:name="vc.codeblooded.tenantree.ui.manager.ManagerTenantsFragment"
+        android:label="Tenants"
+        tools:layout="@layout/fragment_manager_tenants" />
+
+    <fragment
+        android:id="@+id/managerReportsFragment"
+        android:name="vc.codeblooded.tenantree.ui.manager.ManagerReportsFragment"
+        android:label="Reports"
+        tools:layout="@layout/fragment_manager_reports" />
+
+    <fragment
+        android:id="@+id/managerProfileFragment"
+        android:name="vc.codeblooded.tenantree.ui.manager.ManagerProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_manager_profile" />
+
+    <fragment
+        android:id="@+id/managerNotificationsFragment"
+        android:name="vc.codeblooded.tenantree.ui.manager.ManagerNotificationsFragment"
+        android:label="Notifications"
+        tools:layout="@layout/fragment_manager_notifications" />
+
+</navigation>

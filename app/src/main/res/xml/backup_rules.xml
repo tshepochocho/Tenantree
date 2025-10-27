@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude encrypted token storage to avoid restoring stale tokens across devices -->
+    <exclude domain="sharedpref" path="secure_prefs.xml" />
+    <!-- If you have any caches or logs, exclude them too -->
+    <!-- <exclude domain="file" path="cache/" /> -->
+</full-backup-content>
+

@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/neutral_50">
+
+    <!-- Header (dark brand bar) -->
+    <FrameLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:background="@color/brand_ink_900"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="28dp">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            style="@style/T.Display"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical|start"
+            android:text="Choose Language"
+            android:textColor="@color/brand_mint_50" />
+    </FrameLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="16dp"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- Outer soft card container -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardContainer"
+                style="@style/Tenantree.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:padding="16dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <!-- ===== English row ===== -->
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/cardEnglish"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:foreground="?attr/selectableItemBackground"
+                        app:cardCornerRadius="16dp"
+                        app:cardElevation="0dp"
+                        app:strokeColor="@color/neutral_200"
+                        app:strokeWidth="1dp">
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:minHeight="68dp"
+                            android:padding="16dp">
+
+                            <!-- Badge -->
+                            <TextView
+                                android:id="@+id/badgeEn"
+                                android:layout_width="36dp"
+                                android:layout_height="36dp"
+                                android:gravity="center"
+                                android:text="EN"
+                                android:textSize="12sp"
+                                android:fontFamily="@font/poppins_medium"
+                                android:textColor="@color/brand_ink_900"
+                                android:background="@drawable/bg_lang_code_badge"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintBottom_toBottomOf="parent" />
+
+                            <!-- Title -->
+                            <TextView
+                                android:id="@+id/titleEn"
+                                style="@style/T.Body"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="12dp"
+                                android:text="English"
+                                app:layout_constraintStart_toEndOf="@id/badgeEn"
+                                app:layout_constraintTop_toTopOf="@id/badgeEn"
+                                app:layout_constraintEnd_toStartOf="@id/rbEnglish"
+                                app:layout_goneMarginEnd="12dp" />
+
+                            <!-- Subtitle -->
+                            <TextView
+                                android:id="@+id/subEn"
+                                style="@style/T.Caption"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:text="App language"
+                                app:layout_constraintStart_toStartOf="@id/titleEn"
+                                app:layout_constraintTop_toBottomOf="@id/titleEn"
+                                app:layout_constraintEnd_toStartOf="@id/rbEnglish"
+                                app:layout_goneMarginEnd="12dp" />
+
+                            <!-- Radio -->
+                            <com.google.android.material.radiobutton.MaterialRadioButton
+                                android:id="@+id/rbEnglish"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                app:useMaterialThemeColors="false"
+                                app:buttonTint="@color/radio_tint_language"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintBottom_toBottomOf="parent" />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <Space
+                        android:layout_width="1dp"
+                        android:layout_height="12dp" />
+
+                    <!-- ===== Zulu row ===== -->
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/cardZulu"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:foreground="?attr/selectableItemBackground"
+                        app:cardCornerRadius="16dp"
+                        app:cardElevation="0dp"
+                        app:strokeColor="@color/neutral_200"
+                        app:strokeWidth="1dp">
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:minHeight="68dp"
+                            android:padding="16dp">
+
+                            <TextView
+                                android:id="@+id/badgeZu"
+                                android:layout_width="36dp"
+                                android:layout_height="36dp"
+                                android:gravity="center"
+                                android:text="ZU"
+                                android:textSize="12sp"
+                                android:fontFamily="@font/poppins_medium"
+                                android:textColor="@color/brand_ink_900"
+                                android:background="@drawable/bg_lang_code_badge"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintBottom_toBottomOf="parent" />
+
+                            <TextView
+                                android:id="@+id/titleZu"
+                                style="@style/T.Body"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="12dp"
+                                android:text="Zulu"
+                                app:layout_constraintStart_toEndOf="@id/badgeZu"
+                                app:layout_constraintTop_toTopOf="@id/badgeZu"
+                                app:layout_constraintEnd_toStartOf="@id/rbZulu"
+                                app:layout_goneMarginEnd="12dp" />
+
+                            <TextView
+                                android:id="@+id/subZu"
+                                style="@style/T.Caption"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:text="Ulimi lokusebenzisa"
+                                app:layout_constraintStart_toStartOf="@id/titleZu"
+                                app:layout_constraintTop_toBottomOf="@id/titleZu"
+                                app:layout_constraintEnd_toStartOf="@id/rbZulu"
+                                app:layout_goneMarginEnd="12dp" />
+
+                            <com.google.android.material.radiobutton.MaterialRadioButton
+                                android:id="@+id/rbZulu"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                app:useMaterialThemeColors="false"
+                                app:buttonTint="@color/radio_tint_language"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintBottom_toBottomOf="parent" />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <Space
+                        android:layout_width="1dp"
+                        android:layout_height="12dp" />
+
+                    <!-- ===== Afrikaans row ===== -->
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/cardAfr"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:foreground="?attr/selectableItemBackground"
+                        app:cardCornerRadius="16dp"
+                        app:cardElevation="0dp"
+                        app:strokeColor="@color/neutral_200"
+                        app:strokeWidth="1dp">
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:minHeight="68dp"
+                            android:padding="16dp">
+
+                            <TextView
+                                android:id="@+id/badgeAf"
+                                android:layout_width="36dp"
+                                android:layout_height="36dp"
+                                android:gravity="center"
+                                android:text="AF"
+                                android:textSize="12sp"
+                                android:fontFamily="@font/poppins_medium"
+                                android:textColor="@color/brand_ink_900"
+                                android:background="@drawable/bg_lang_code_badge"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintBottom_toBottomOf="parent" />
+
+                            <TextView
+                                android:id="@+id/titleAf"
+                                style="@style/T.Body"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="12dp"
+                                android:text="Afrikaans"
+                                app:layout_constraintStart_toEndOf="@id/badgeAf"
+                                app:layout_constraintTop_toTopOf="@id/badgeAf"
+                                app:layout_constraintEnd_toStartOf="@id/rbAfr"
+                                app:layout_goneMarginEnd="12dp" />
+
+                            <TextView
+                                android:id="@+id/subAf"
+                                style="@style/T.Caption"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:text="App taal"
+                                app:layout_constraintStart_toStartOf="@id/titleAf"
+                                app:layout_constraintTop_toBottomOf="@id/titleAf"
+                                app:layout_constraintEnd_toStartOf="@id/rbAfr"
+                                app:layout_goneMarginEnd="12dp" />
+
+                            <com.google.android.material.radiobutton.MaterialRadioButton
+                                android:id="@+id/rbAfr"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                app:useMaterialThemeColors="false"
+                                app:buttonTint="@color/radio_tint_language"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintBottom_toBottomOf="parent" />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Continue -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnContinue"
+                style="@style/Tenantree.Button"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="12dp"
+                android:text="Continue" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

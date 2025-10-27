@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Checked: dark ink ring + dot -->
+    <item android:state_checked="true" android:color="@color/brand_ink_900"/>
+    <!-- Unchecked: light grey ring -->
+    <item android:color="@color/neutral_200"/>
+</selector>

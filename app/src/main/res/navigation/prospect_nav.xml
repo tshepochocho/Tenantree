@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/prospect_nav"
+    app:startDestination="@id/prospectGalleryFragment">
+
+    <fragment
+        android:id="@+id/prospectGalleryFragment"
+        android:name="vc.codeblooded.tenantree.ui.prospect.ProspectGalleryFragment"
+        android:label="Browse"
+        tools:layout="@layout/fragment_prospect_gallery">
+        <action
+            android:id="@+id/action_prospectGallery_to_detail"
+            app:destination="@id/prospectListingDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/prospectMapFragment"
+        android:name="vc.codeblooded.tenantree.ui.prospect.ProspectMapFragment"
+        android:label="Map"
+        tools:layout="@layout/fragment_prospect_map">
+        <action
+            android:id="@+id/action_prospectMap_to_detail"
+            app:destination="@id/prospectListingDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/prospectAssistantFragment"
+        android:name="vc.codeblooded.tenantree.ui.prospect.ProspectAssistantFragment"
+        android:label="Assistant"
+        tools:layout="@layout/fragment_prospect_assistant" />
+
+    <fragment
+        android:id="@+id/prospectApplicationsFragment"
+        android:name="vc.codeblooded.tenantree.ui.prospect.ProspectApplicationsFragment"
+        android:label="Applications"
+        tools:layout="@layout/fragment_prospect_applications" />
+
+    <fragment
+        android:id="@+id/prospectProfileFragment"
+        android:name="vc.codeblooded.tenantree.ui.prospect.ProspectProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_prospect_profile" />
+
+    <fragment
+        android:id="@+id/prospectListingDetailFragment"
+        android:name="vc.codeblooded.tenantree.ui.prospect.ProspectListingDetailFragment"
+        android:label="Listing"
+        tools:layout="@layout/fragment_prospect_listing_detail">
+        <argument
+            android:name="propertyId"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_prospectListingDetail_to_application"
+            app:destination="@id/prospectApplicationFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/prospectApplicationFragment"
+        android:name="vc.codeblooded.tenantree.ui.prospect.ProspectApplicationFragment"
+        android:label="Application"
+        tools:layout="@layout/fragment_prospect_application">
+        <argument
+            android:name="propertyId"
+            app:argType="string" />
+        <argument
+            android:name="propertyName"
+            app:argType="string"
+            android:defaultValue="" />
+        <argument
+            android:name="unitId"
+            app:argType="string"
+            app:nullable="true" />
+        <action
+            android:id="@+id/action_prospectApplication_to_success"
+            app:destination="@id/prospectApplicationSuccessFragment"
+            app:popUpTo="@id/prospectApplicationFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/prospectApplicationSuccessFragment"
+        android:name="vc.codeblooded.tenantree.ui.prospect.ProspectApplicationSuccessFragment"
+        android:label="Success"
+        tools:layout="@layout/fragment_prospect_application_success">
+        <action
+            android:id="@+id/action_prospectApplicationSuccess_to_applications"
+            app:destination="@id/prospectApplicationsFragment"
+            app:popUpTo="@id/prospectGalleryFragment"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+</navigation>

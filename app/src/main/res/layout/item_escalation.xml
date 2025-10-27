@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app='http://schemas.android.com/apk/res-auto'
+    style="@style/Tenantree.Card"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="12dp">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical">
+
+            <ImageView
+                android:layout_width="24dp" android:layout_height="24dp"
+                android:src="@drawable/ic_mail_24" android:contentDescription="@null"/>
+
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:textColor="@color/neutral_700" android:textSize="14sp" android:fontFamily="@font/poppins_medium"
+                android:maxLines="1" android:ellipsize="end"/>
+
+            <TextView
+                android:id="@+id/tvBadgeStatus"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Open"
+                android:paddingStart="8dp" android:paddingEnd="8dp" android:paddingTop="2dp" android:paddingBottom="2dp"
+                android:background="@drawable/bg_row_soft" android:textColor="@color/neutral_700"
+                android:textSize="12sp" android:fontFamily="@font/poppins_medium"/>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="6dp" android:gravity="center_vertical">
+
+            <ImageView
+                android:layout_width="18dp" android:layout_height="18dp"
+                android:src="@drawable/ic_person_24" android:contentDescription="@null"/>
+
+            <TextView
+                android:id="@+id/tvMeta"
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:layout_marginStart="6dp"
+                android:textColor="@color/neutral_500" android:textSize="12sp" android:fontFamily="@font/poppins_regular"
+                android:maxLines="1" android:ellipsize="end"/>
+
+            <TextView
+                android:id="@+id/tvBadgePriority"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Normal"
+                android:paddingStart="8dp" android:paddingEnd="8dp" android:paddingTop="2dp" android:paddingBottom="2dp"
+                android:background="@drawable/bg_row_soft" android:textColor="@color/neutral_700"
+                android:textSize="12sp" android:fontFamily="@font/poppins_medium"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvPreview"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="@color/neutral_500" android:textSize="12sp" android:fontFamily="@font/poppins_regular"
+            android:maxLines="2" android:ellipsize="end"/>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

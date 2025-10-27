@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/managerDashboardFragment"
+        android:icon="@drawable/ic_dashboard_24"
+        android:title="Dashboard" />
+
+    <item
+        android:id="@+id/managerPropertiesFragment"
+        android:icon="@drawable/ic_home_24"
+        android:title="Properties" />
+
+    <item
+        android:id="@+id/managerTenantsFragment"
+        android:icon="@drawable/ic_people_24"
+        android:title="Tenants" />
+
+    <item
+        android:id="@+id/managerReportsFragment"
+        android:icon="@drawable/ic_analytics_24"
+        android:title="Reports" />
+
+    <item
+        android:id="@+id/managerProfileFragment"
+        android:icon="@drawable/ic_person_24"
+        android:title="Profile" />
+
+</menu>
